@@ -28,6 +28,9 @@ final class Dot
     ) {
     }
 
+    /**
+     * @param Graph<*> $graph
+     */
     #[\NoDiscard]
     public function __invoke(Graph $graph): Content
     {
@@ -69,6 +72,8 @@ final class Dot
     }
 
     /**
+     * @param Graph<*> $graph
+     *
      * @return Sequence<Str>
      */
     private function attributes(Graph $graph): Sequence
@@ -84,6 +89,8 @@ final class Dot
     }
 
     /**
+     * @param Graph<*> $graph
+     *
      * @return Sequence<Str>
      */
     private function clusters(Graph $graph): Sequence
@@ -97,6 +104,8 @@ final class Dot
     }
 
     /**
+     * @param Graph<*> $graph
+     *
      * @return Sequence<Str>
      */
     private function edges(Graph $graph): Sequence
@@ -113,6 +122,8 @@ final class Dot
     }
 
     /**
+     * @param Graph<*> $graph
+     *
      * @return Sequence<Str>
      */
     private function lonelyRoots(Graph $graph): Sequence
@@ -127,6 +138,8 @@ final class Dot
     }
 
     /**
+     * @param Graph<*> $graph
+     *
      * @return Sequence<Str>
      */
     private function styledNodes(Graph $graph): Sequence
@@ -141,6 +154,8 @@ final class Dot
     }
 
     /**
+     * @param Graph<*> $cluster
+     *
      * @return Sequence<Str>
      */
     private function cluster(Graph $cluster): Sequence
